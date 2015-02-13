@@ -48,7 +48,7 @@ Table of version control tools, whether they are distributed or centralized, ope
 
 
 <tr>
-<td class="left">bazaar (written in Python)</td>
+<td class="left">bazaar</td>
 <td class="left">Dist.</td>
 <td class="left">written in Python</td>
 <td class="right">&#xa0;</td>
