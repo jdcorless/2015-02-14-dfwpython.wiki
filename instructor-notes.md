@@ -202,9 +202,16 @@ Make github repo a remote of my local.
 
 # Conflicts
 
+- With two repos above, make change to same line or nearby lines
+- Try to push both to github, review error message
+- `git pull` and review how edits not merged because of conflicts
+- `git` stages every other change in index, up to user to resolve conflict in file
+- Then `add` and `commit` modified file to make a merge commit
+- If more time, could show that well separated lines don't yield conflicts
+
 # Some Porcelain Commands
 
-If the audience seems more advanced, can use some of these commands to show some more functionality.
+If the audience seems more advanced, use some of these commands to show more functionality.
 
     git hash-object python.txt # will give the SHA-1
     git cat-file -p 3fe456d    # prints that object, -t to see type
