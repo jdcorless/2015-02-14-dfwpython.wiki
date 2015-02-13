@@ -1,1 +1,1 @@
-Welcome to the 2015-02-14-dfwpython wiki!
+In this wiki I will keep notes regarding teaching this intro to git session.
